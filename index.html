@@ -1,9 +1,9 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ro">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Simple Webpage</title>
+    <title>Home - My Simple Webpage</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -11,38 +11,46 @@
         <h1>Welcome to My Page</h1>
         <nav>
             <ul>
-                <li><a href="#home">Home</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#contact">Contact</a></li>
+                <li><a href="index.html" class="active">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
             </ul>
         </nav>
     </header>
 
     <main>
-        <p>Bine ati venit pe pagina mea web</p>
+        <p class="welcome-banner">Bine ați venit pe pagina mea web!</p>
 
         <section id="despre">
             <h2>Despre mine</h2>
-            <p>Sunt un student pasionat de tehnologie si dezvoltare web.</p>
-            </section>
+            <p>Sunt un student pasionat de tehnologie și dezvoltare web. Explorează paginile din meniul de sus pentru a afla mai multe despre proiectele mele sau pentru a lua legătura cu mine.</p>
+        </section>
+
         <section id="home">
-            <h2>Home</h2>
-            <p>This is a simple webpage created with HTML and CSS.</p>
-        </section>
+            <h2>Home - Galerie & Proiecte</h2>
+            <p>Aceasta este pagina principală, creată cu HTML5 semantic și CSS3 modern. Mai jos găsești câteva imagini reprezentative pentru pasiunea mea legată de programare și tehnologie:</p>
+            
+            <div class="image-gallery">
+                <figure class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=600&q=80" alt="Laptop cu cod HTML și CSS">
+                    <figcaption>Dezvoltare Web Front-End</figcaption>
+                </figure>
 
-        <section id="about">
-            <h2>About</h2>
-            <p>Learn more about what we do.</p>
-        </section>
+                <figure class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=600&q=80" alt="Ecran cu linii de cod">
+                    <figcaption>Cod Curat & Modern</figcaption>
+                </figure>
 
-        <section id="contact">
-            <h2>Contact</h2>
-            <p>Get in touch with us!</p>
+                <figure class="gallery-card">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=600&q=80" alt="Spațiu de lucru tehnologic">
+                    <figcaption>Inovație & Tehnologie</figcaption>
+                </figure>
+            </div>
         </section>
     </main>
 
     <footer>
-        <p>&copy; 2025 My Simple Webpage. All rights reserved.</p>
+        <p>&copy; 2026 My Simple Webpage. All rights reserved.</p>
     </footer>
 </body>
 </html>
